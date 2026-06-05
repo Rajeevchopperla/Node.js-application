@@ -42,7 +42,8 @@ app.get('/', (req, res) => {
     </head>
     <body>
         <div class="container">
-            <h1>✅ GithubActions Pipeline is Working</h1>
+            <h1>✅ GithubActions Pipeline is Working
+                        On Ec2 Server </h1>
             <p>CI/CD Test Successful</p>
         </div>
     </body>
